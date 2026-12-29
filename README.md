@@ -27,8 +27,16 @@ For most learners, use this order: **Python → NumPy → pandas**. MATLAB is a 
 
 The `archive/` folders inside courses preserve earlier practice material. Start with the numbered lessons; archived files may be rough or incomplete.
 
-## Help improve the Hub
+## Want to contribute?
 
-This project welcomes beginner-friendly contributions: clearer explanations, corrected examples, accessible setup instructions, and useful exercises. Read [CONTRIBUTING.md](CONTRIBUTING.md), browse [open issues](https://github.com/zaidrahil/learning-hub/issues), or [report a problem](https://github.com/zaidrahil/learning-hub/issues/new).
+**Your help can make these lessons easier for the next learner.** First-time contributors are welcome. You can:
+
+- explain a confusing idea in simpler words;
+- fix a typo, broken link, or code example;
+- add a small, runnable example or practice question;
+- improve setup steps for a beginner's computer; or
+- report something that did not work for you.
+
+Choose an [open issue](https://github.com/zaidrahil/learning-hub/issues) or [open an issue with your suggestion](https://github.com/zaidrahil/learning-hub/issues/new). If you already have a change, follow [the contribution guide](CONTRIBUTING.md) to send a pull request. Please describe what you changed and what you checked; small, focused contributions are appreciated.
 
 The repository is available under the [MIT License](LICENSE). Please contribute only material you have permission to share and credit sources when appropriate.
