@@ -2,6 +2,10 @@
 
 A beginner-friendly learning path for Python, NumPy, pandas, and MATLAB.
 
+## Help wanted
+
+Help make these materials better for beginners. Contributions to explanations, examples, exercises, and setup guides are welcome, as are reports of mistakes or broken links. See the [contribution guide](CONTRIBUTING.md) or [open an issue](https://github.com/zaidrahil/learning-hub/issues).
+
 ## Start here
 
 New to programming? Start with [Python](python/README.md). Open each topic's README for its setup and lesson guide, then follow the numbered lessons or notebooks in order.
