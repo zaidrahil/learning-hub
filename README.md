@@ -28,10 +28,4 @@ Learn MATLAB foundations, math, and plots. This is a separate path and can be st
 
 Each topic folder has its own README and numbered learning materials. The docs add explanations; examples provide practice where available; and archives preserve earlier notes and exercises.
 
-## Original repositories
-
-These are snapshots from the original repositories:
-
-[learnpython](https://github.com/zaidrahil/learnpython) | [learningnumpy](https://github.com/zaidrahil/learningnumpy) | [pandas-learning](https://github.com/zaidrahil/pandas-learning) | [matlabbasics](https://github.com/zaidrahil/matlabbasics)
-
-The originals remain separate; changes there do not automatically sync here.
+## Course materials\n\nPython, NumPy, pandas, and MATLAB learning materials are maintained in this repository. Follow the topic folders and numbered lessons above for the current course paths.\n
