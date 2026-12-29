@@ -39,4 +39,8 @@ The `archive/` folders inside courses preserve earlier practice material. Start 
 
 Choose an [open issue](https://github.com/zaidrahil/learning-hub/issues) or [open an issue with your suggestion](https://github.com/zaidrahil/learning-hub/issues/new). If you already have a change, follow [the contribution guide](CONTRIBUTING.md) to send a pull request. Please describe what you changed and what you checked; small, focused contributions are appreciated.
 
+If the Hub has helped you learn, consider [starring the repository](https://github.com/zaidrahil/learning-hub) and sharing it with a learner who might find it useful. Genuine stars and thoughtful contributions help other people discover the project.
+
+See the [maintainer responsibilities](MAINTAINERS.md) and [support guide](SUPPORT.md) for how the project is maintained and where to ask for help.
+
 The repository is available under the [MIT License](LICENSE). Please contribute only material you have permission to share and credit sources when appropriate.
