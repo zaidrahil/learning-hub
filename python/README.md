@@ -1,8 +1,10 @@
 # Learn Python
 
-A beginner-friendly course with explanations, runnable examples, and practice in a clear order. Start with the lessons below; each lesson introduces the idea, explains the syntax, and gives exercises.
+A beginner-friendly course for learning programming with Python. No previous coding experience is needed. Follow the lessons in order; each one explains the idea, walks through code, and gives you practice.
 
-## Course
+If this is your first course, first read the Hub's [Beginner's Guide](../docs/BEGINNER_GUIDE.md) for setup and study tips.
+
+## Learning path
 
 1. [Values, variables, and output](lessons/01-values-and-output.md)
 2. [Input, conversion, and operators](lessons/02-input-and-operators.md)
@@ -14,14 +16,24 @@ A beginner-friendly course with explanations, runnable examples, and practice in
 8. [Classes and objects](lessons/08-classes-and-objects.md)
 9. [Small projects](lessons/09-small-projects.md)
 
-Each page contains theory, explained code, common mistakes, and practice prompts. The old scripts and sample text files are preserved in [archive/original-practice](archive/original-practice/), grouped by topic. They are early snapshots, so use the lessons as the reliable starting point.
+Each lesson includes explanations and practice prompts. The `docs/` folder has short topic references. Earlier practice files are grouped in [archive](archive/README.md); some are rough snapshots, so use the numbered lessons as the guided course.
 
-## Run code
+## What you need
 
-Install Python 3 and check it with `python --version`. The course uses only the standard library. Copy a code block to a `.py` file and run it:
+Install Python 3 and check the installation in a terminal:
+
+```bash
+python --version
+```
+
+On some macOS or Linux systems, use `python3 --version`. This course uses only Python's standard library, so lesson 1 needs no package installation. Read the Hub's [Python setup instructions](../docs/BEGINNER_GUIDE.md#2-set-up-python-courses) if the command is unavailable.
+
+## Run your practice
+
+Save an example as a `.py` file and run it from the terminal:
 
 ```bash
 python practice.py
 ```
 
-Examples using `input()` wait for keyboard input. For archived file exercises, run from the relevant archive folder so the sample text files are in the working directory. The archived `tutlegame.py` example needs the optional `prettytable` package.
+Use your editor's run button if you prefer. Examples with `input()` wait for you to type a response. Try each exercise in a separate file before looking back at the example. The archived `prettytable` exercise needs an optional package; the numbered lessons do not.

@@ -44,6 +44,20 @@ print(languages)  # Python appears once
 
 Use `key in dictionary` or `item in set` to test membership. Use `.get(key, default)` if a dictionary key might be missing.
 
+### Count items with a dictionary
+
+```python
+words = "tea coffee tea water coffee tea".split()
+counts = {}
+
+for word in words:
+    counts[word] = counts.get(word, 0) + 1
+
+print(counts)  # {'tea': 3, 'coffee': 2, 'water': 1}
+```
+
+`split()` makes a list of words. For each word, `get(word, 0)` reads the current count or uses 0 when the key is new. Adding 1 updates the dictionary entry. This pattern is called a frequency count.
+
 ## Try it
 
 1. Store five scores in a list and calculate the average.

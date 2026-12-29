@@ -20,6 +20,18 @@ Here `Student(...)` creates an object. `name` and `score` are instance attribute
 
 Use a class when several related objects need the same structure and behavior. For a single calculation, a function is simpler.
 
+Each object stores its own attribute values. Creating a second student does not change the first one:
+
+```python
+first = Student("Asha", 82)
+second = Student("Ravi", 45)
+
+print(first.passed())   # True
+print(second.passed())  # False
+```
+
+Both objects use the same `passed` method, but `self.score` refers to the score stored on the object receiving the call. This is the main benefit of an instance method: the behavior works with each object's own data.
+
 ## Try it
 
 1. Create a `Book` class with title and author attributes.

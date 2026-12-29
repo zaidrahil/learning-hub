@@ -20,6 +20,18 @@ def greet(name="friend"):
     return f"Hello, {name}!"
 ```
 
+When calling a function, positional arguments match parameters by order. Keyword arguments name the parameter, which can make a call easier to read:
+
+```python
+def rectangle_area(width, height):
+    return width * height
+
+area = rectangle_area(height=4, width=3)
+print(area)  # 12
+```
+
+The function returns a number; assigning the call stores that returned value in `area`. The order of keyword arguments does not matter. Prefer clear parameter names and return a result so callers can print it, save it, or use it in another calculation.
+
 ## Modules
 
 A module is a Python file. Importing it makes its names available to another file. Code at the top level of a module runs when it is imported, so keep demonstrations behind this guard:

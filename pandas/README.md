@@ -1,36 +1,29 @@
-# Pandas Learning Path
+# Learning pandas
 
-A beginner-friendly pandas course with five ordered notebooks. Each lesson explains the theory and purpose of the pandas methods before showing corrected, self-contained examples. The original raw notebooks are preserved in [archive/original-notebooks](archive/original-notebooks/).
+This course teaches table-shaped data work in pandas. It assumes basic Python: variables, lists, function calls, and simple conditions. If those are unfamiliar, start with the [Python course](../python/README.md). You do not need an external dataset for the main lessons; examples use small data created in the notebook.
 
-## Lessons
+## Follow the lessons in order
 
 1. [Load and inspect data](notebooks/01-loading-and-inspecting.ipynb) — `read_csv`, `head`, `info`, `shape`, and column types.
-2. [Series and DataFrames](notebooks/02-series-and-dataframes.ipynb) — create tabular data, select columns, and use labels and indexes.
-3. [Filter rows and columns](notebooks/03-filtering-data.ipynb) — Boolean masks, `loc`, `isin`, and combined conditions.
-4. [Update data](notebooks/04-updating-data.ipynb) — rename labels, assign values, transform columns, and remove rows.
-5. [Analyze and clean](notebooks/05-analysis-and-cleaning.ipynb) — summary statistics, `groupby`, missing values, and data types.
+2. [Series and DataFrames](notebooks/02-series-and-dataframes.ipynb) — table structure, labels, indexes, and selecting rows or columns.
+3. [Filter data](notebooks/03-filtering-data.ipynb) — Boolean masks, `loc`, `isin`, and combined conditions.
+4. [Update data](notebooks/04-updating-data.ipynb) — rename labels, assign values, transform columns, combine, and sort.
+5. [Analyze and clean](notebooks/05-analysis-and-cleaning.ipynb) — summaries, `groupby`, missing values, and data types.
 
-The explanations in [the learning guide](docs/learning-guide.md) describe what the key methods do, why to use them, and common mistakes.
+Read the [pandas learning guide](docs/learning-guide.md) for a quick explanation of common operations. Earlier notebooks are preserved in [archive](archive/README.md); the numbered notebooks are the guided path.
 
-## Setup
+## Install and open the notebooks
 
-Install Python 3 and pandas:
+Use the Python environment setup in the Hub's [Beginner's Guide](../docs/BEGINNER_GUIDE.md#2-set-up-python-courses). Activate that environment, then install pandas and Jupyter:
 
 ```bash
 python -m pip install pandas jupyter
 ```
 
-Start Jupyter from this repository folder with `jupyter notebook` or open the notebooks in VS Code. Run cells from top to bottom because later examples reuse earlier variables.
+Run `jupyter notebook` from the repository root and open the `notebooks/` folder. Run cells from top to bottom. If you restart the kernel, run the setup cells again.
 
-## Optional survey data
+## Practice carefully
 
-Several examples use the Stack Overflow 2019 developer survey. Download the response CSV and its schema CSV from the official survey download page and place them in `data/` as `survey_results_public.csv` and `survey_results_schema.csv`. The response CSV is large and is excluded from version control. Small in-notebook examples do not need these files.
+Inspect `df.head()`, `df.shape`, and `df.dtypes` before changing a table. After every filtering, update, or cleaning step, inspect the result and check how many rows remain. Keep raw data separate when working with a real dataset, and write down assumptions used to fill missing values or convert categories to numbers.
 
-## Notebook habits
-
-- Read a lesson's Markdown cells before running its code.
-- Inspect `df.shape`, `df.dtypes`, and `df.head()` before transforming a dataset.
-- Prefer `df.loc[condition, columns]` when selecting by labels or conditions.
-- Keep a copy of raw data before making many changes.
-- Check the result after each update so you know which rows or columns changed.
-
+An optional large survey dataset is described in [data/README.md](data/README.md). It is not required for any of the five core lessons.

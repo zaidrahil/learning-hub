@@ -31,6 +31,21 @@ else:
     price = 15
 ```
 
+Conditions are checked from top to bottom. Once a branch matches, Python skips the remaining branches. In the example, age 50 matches the middle range, so `price` becomes 0.
+
+## Validate a value before using it
+
+```python
+score = 105
+
+if 0 <= score <= 100:
+    print("Score is in range.")
+else:
+    print("Score must be from 0 to 100.")
+```
+
+The chained comparison means `score` must be at least 0 **and** at most 100. This checks the range; it does not convert text input or catch invalid text. Those are separate steps covered in lessons 2 and 7.
+
 ## Try it
 
 1. Ask for a number and report whether it is positive, negative, or zero.

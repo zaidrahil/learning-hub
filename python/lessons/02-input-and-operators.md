@@ -30,8 +30,22 @@ Comparison operators such as `==`, `!=`, `<`, and `>=` produce a Boolean. A sing
 Multiplication and division happen before addition and subtraction. Use parentheses to show the intended calculation:
 
 ```python
+first_score = 72
+second_score = 88
 average = (first_score + second_score) / 2
+print(average)  # 80.0
 ```
+
+Here is a complete conversion example that does not depend on variables from another cell:
+
+```python
+total_minutes = 135
+hours = total_minutes // 60
+minutes = total_minutes % 60
+print(f"{total_minutes} minutes is {hours} hour(s) and {minutes} minute(s).")
+```
+
+`//` gives the number of complete hours. `%` gives the leftover minutes. The output is `135 minutes is 2 hour(s) and 15 minute(s).` Parentheses in the average example are important: they add the scores before dividing by two.
 
 ## Try it
 

@@ -15,6 +15,17 @@ print(notes)
 
 Be careful with `"w"`: it erases previous contents. Relative paths are resolved from the current working directory.
 
+For a small text file, `readlines()` returns a list with one string per line. `strip()` removes the newline and surrounding whitespace from each string:
+
+```python
+with open("names.txt", "r", encoding="utf-8") as file:
+    names = [line.strip() for line in file]
+
+print(names)
+```
+
+This expects `names.txt` to exist in the current working directory. If it does not, Python raises `FileNotFoundError`. Use a known sample file or create the file first; do not catch the error unless your program can explain or recover from it.
+
 ## Handle expected exceptions
 
 ```python

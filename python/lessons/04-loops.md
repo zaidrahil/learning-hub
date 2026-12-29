@@ -44,6 +44,21 @@ for index, name in enumerate(names, start=1):
 
 A list comprehension builds a list from an iterable: `squares = [number ** 2 for number in range(1, 5)]`.
 
+The same calculation with a regular loop makes each step visible:
+
+```python
+temperatures = [18, 21, 16, 24]
+warm_days = 0
+
+for temperature in temperatures:
+    if temperature >= 20:
+        warm_days += 1
+
+print(warm_days)  # 2
+```
+
+The loop visits each temperature once. The `if` decides whether to add one to the counter. A counter is useful when you need a total count; a list comprehension is useful when you need to build a new list of values.
+
 ## Try it
 
 1. Print the 1-to-10 multiplication table for a number.
