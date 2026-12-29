@@ -1,24 +1,36 @@
 # Contributing to Learning Hub
 
-Thank you for helping make these materials useful to beginners. Contributions of all sizes are welcome.
+Thanks for helping make the Hub accurate, approachable, and useful. Contributions can be small: fixing a typo, explaining a term, improving setup steps, adding an exercise, or reporting a broken example.
 
-## Ways to help
+## Before you edit
 
-- Report mistakes, broken links, or unclear explanations in an issue. Include the topic and file or lesson.
-- Improve explanations, examples, exercises, or setup guides in any topic folder.
-- Suggest a learning improvement or review a pull request.
+1. Read the course README and nearby lessons so your change fits the learning sequence.
+2. Check open issues and pull requests for similar work. Discuss larger changes in an issue first.
+3. Fork the repository and create a focused branch, for example `docs/clearer-array-explanation`.
 
-## How to contribute
+## Write for beginners
 
-1. Check existing issues and pull requests. Discuss larger changes in an issue first.
-2. Fork the repository and create a branch. Edit the relevant topic folder and keep lessons in order.
-3. Check links and run changed examples or notebooks where practical. Note what you tested.
-4. Open a pull request against main. Describe the change, affected files, tests, and related issue.
+- Keep one main idea per section and explain new terms before relying on them.
+- Use small examples with meaningful names and explain important lines.
+- Add an exercise or expected observation when it helps learners practice.
+- Keep lesson filenames numbered and use repository-relative links.
+- For notebooks, include Markdown explanations, keep cells runnable from top to bottom, and avoid machine-specific paths or private data.
+- Preserve earlier notes in `archive/`; add guided content to the numbered lesson path.
+- Use original examples or material with a license that permits sharing. Credit external sources and respect their licenses.
 
-## Writing guidelines
+## Check your change
 
-Keep explanations clear for beginners and changes focused. Add practice or expected results when useful.
+Before opening a pull request:
 
-Share only material you have permission to use, credit sources, and omit private data or credentials.
+- Read the rendered Markdown and follow links you changed.
+- Run changed Python examples or notebook cells when practical. If you cannot run them, say so in the pull request.
+- For notebooks, restart the kernel and run the lesson from the first cell when practical.
+- Review `git diff` and remove credentials, private data, generated output, and unrelated changes.
 
-Be respectful and constructive in issues, pull requests, and reviews.
+## Open a pull request
+
+Push your branch and open a pull request against `main`. Explain the learner problem, summarize the change, list the files affected, and note what you checked. Link a related issue when there is one. A maintainer may suggest revisions before merging.
+
+## Be kind and safe
+
+Assume good intent, give specific and respectful feedback, and welcome questions from first-time contributors. Never commit passwords, API keys, personal records, or data you do not have permission to publish.

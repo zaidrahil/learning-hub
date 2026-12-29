@@ -1,31 +1,34 @@
 # Learning Hub
 
-A beginner-friendly learning path for Python, NumPy, pandas, and MATLAB.
+**A free, open learning path for Python, NumPy, pandas, and MATLAB.** Start with the guide below, choose a course, and learn by reading, running, changing, and explaining small examples.
 
-## Help wanted
+## New here? Start with the beginner guide
 
-Help make these materials better for beginners. Contributions to explanations, examples, exercises, and setup guides are welcome, as are reports of mistakes or broken links. See the [contribution guide](CONTRIBUTING.md) or [open an issue](https://github.com/zaidrahil/learning-hub/issues).
+Read [Beginner's Guide](docs/BEGINNER_GUIDE.md) for setup help, a suggested study routine, notebook instructions, and troubleshooting. You do not need prior programming experience to start the Python course.
 
-## Start here
+## Choose a course
 
-New to programming? Start with [Python](python/README.md). Open each topic's README for its setup and lesson guide, then follow the numbered lessons or notebooks in order.
+| Course | Best for | Start here |
+| --- | --- | --- |
+| **Python** | Learning programming fundamentals: values, decisions, loops, collections, functions, files, and small projects. | [Python course](python/README.md) |
+| **NumPy** | Working with numerical arrays after learning basic Python. | [NumPy course](numpy/README.md) |
+| **pandas** | Loading, selecting, cleaning, and analyzing table-shaped data. Basic Python helps. | [pandas course](pandas/README.md) |
+| **MATLAB** | Learning MATLAB arrays, matrix math, plotting, and functions. It can be studied independently. | [MATLAB course](matlab/README.md) |
 
-## Suggested learning order
+For most learners, use this order: **Python → NumPy → pandas**. MATLAB is a separate language and can be taken at any time. If your goal is only MATLAB, begin with that course directly.
 
-### 1. [Python](python/README.md)
-Learn the fundamentals before working with Python libraries.
+## How to learn here
 
-### 2. [NumPy](numpy/README.md)
-Build on Python with arrays and numerical operations.
+1. Open the course README and follow its numbered lessons in order.
+2. Read the explanation before running code. Predict what the example will do.
+3. Run it, compare the result with your prediction, then change one thing.
+4. Complete the practice prompts in your own words or code.
+5. If something is unclear or incorrect, open an issue with the course and lesson name.
 
-### 3. [pandas](pandas/README.md)
-Work with tabular data, including selecting, updating, analyzing, and cleaning it.
+The `archive/` folders inside courses preserve earlier practice material. Start with the numbered lessons; archived files may be rough or incomplete.
 
-### 4. [MATLAB](matlab/README.md)
-Learn MATLAB foundations, math, and plots. This is a separate path and can be studied independently. Open the notebooks in MATLAB or MATLAB Online.
+## Help improve the Hub
 
-## How the repository is organized
+This project welcomes beginner-friendly contributions: clearer explanations, corrected examples, accessible setup instructions, and useful exercises. Read [CONTRIBUTING.md](CONTRIBUTING.md), browse [open issues](https://github.com/zaidrahil/learning-hub/issues), or [report a problem](https://github.com/zaidrahil/learning-hub/issues/new).
 
-Each topic folder has its own README and numbered learning materials. The docs add explanations; examples provide practice where available; and archives preserve earlier notes and exercises.
-
-## Course materials\n\nPython, NumPy, pandas, and MATLAB learning materials are maintained in this repository. Follow the topic folders and numbered lessons above for the current course paths.\n
+The repository is available under the [MIT License](LICENSE). Please contribute only material you have permission to share and credit sources when appropriate.
